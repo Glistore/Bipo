@@ -1,0 +1,5 @@
+send_v1/output.txt
+send_v1/S044_back.txt
+send_v1/S09/*.txt
+*.o
+.DS_Store
